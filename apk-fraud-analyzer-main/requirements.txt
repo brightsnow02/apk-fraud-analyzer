@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+openai
+requests
+pydantic-settings
+python-dotenv
+reportlab
